@@ -1,0 +1,13 @@
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f6f7fb;
+  color: #222;
+  margin: 0;
+}
+header {
+  background: #fff;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #e6e9ef;
+}
+h1 { color: #0b74de; }
